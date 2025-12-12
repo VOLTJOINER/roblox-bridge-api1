@@ -1,0 +1,2 @@
+flask
+gunicorn  # Required for stable web service hosting on Render
